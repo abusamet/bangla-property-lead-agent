@@ -1,0 +1,10 @@
+# Fictional sample leads. Names and numbers are invented for demonstration.
+# --- Lead 1: HOT, Banglish plot buyer ---
+Lead: Assalamu alaikum, ami Purbachal e 5 katha plot kinte chai
+Lead: Budget 60 lakh, kisti te nibo, ei mashe kinte chai
+Lead: Amar nam Rahim Uddin, number 01712345678, site visit korte chai
+# --- Lead 2: WARM, Bangla flat seeker (simulate separately) ---
+# Lead: আমি উত্তরা এলাকায় ১২০০ স্কয়ার ফুট ফ্ল্যাট খুঁজছি
+# Lead: বাজেট ১ কোটি, ব্যাংক লোনে নিব, কয়েক মাসের মধ্যে কিনতে চাই
+# --- Lead 3: COLD, English just looking (simulate separately) ---
+# Lead: Hi, just looking at flats in Dhaka for now, no hurry
