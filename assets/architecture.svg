@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Architecture diagram">
+  <rect width="1280" height="420" fill="#0a1628"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="640" y="52" font-size="30" font-weight="700" fill="#ffffff">How it works</text>
+    <g font-size="20">
+      <rect x="40" y="130" width="210" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+      <text x="145" y="175" fill="#ffffff">Lead message</text>
+      <text x="145" y="205" fill="#8fa5c4" font-size="16">Messenger / WhatsApp</text>
+
+      <rect x="310" y="130" width="210" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+      <text x="415" y="175" fill="#ffffff">Extraction</text>
+      <text x="415" y="205" fill="#8fa5c4" font-size="16">budget · katha · phone</text>
+
+      <rect x="580" y="130" width="210" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+      <text x="685" y="175" fill="#ffffff">Scoring</text>
+      <text x="685" y="205" fill="#8fa5c4" font-size="16">HOT / WARM / COLD</text>
+
+      <rect x="850" y="130" width="210" height="110" rx="14" fill="#12294d" stroke="#c9a227" stroke-width="2"/>
+      <text x="955" y="175" fill="#ffffff">Next question</text>
+      <text x="955" y="205" fill="#8fa5c4" font-size="16">one at a time, mirrored</text>
+
+      <rect x="850" y="290" width="210" height="90" rx="14" fill="#1d3a66" stroke="#c9a227" stroke-width="2"/>
+      <text x="955" y="330" fill="#ffffff">Human executive</text>
+      <text x="955" y="356" fill="#8fa5c4" font-size="16">visit · callback · handoff</text>
+
+      <rect x="310" y="290" width="210" height="90" rx="14" fill="#1d3a66" stroke="#c9a227" stroke-width="2"/>
+      <text x="415" y="330" fill="#ffffff">Guardrails</text>
+      <text x="415" y="356" fill="#8fa5c4" font-size="16">no invented price/approval</text>
+    </g>
+    <g stroke="#c9a227" stroke-width="3" fill="none">
+      <path d="M250 185 H300"/><path d="M520 185 H570"/><path d="M790 185 H840"/>
+      <path d="M955 240 V280"/><path d="M415 240 V280"/>
+    </g>
+    <g fill="#c9a227">
+      <polygon points="300,185 288,178 288,192"/><polygon points="570,185 558,178 558,192"/>
+      <polygon points="840,185 828,178 828,192"/><polygon points="955,282 948,270 962,270"/>
+      <polygon points="415,282 408,270 422,270"/>
+    </g>
+  </g>
+</svg>
